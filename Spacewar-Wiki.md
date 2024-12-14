@@ -10,6 +10,10 @@ This short video shows how the functionality of the game should work as both shi
 
 As of now I have not been able to get any projection onto the screen but have been able to have the code compile 100% whith no errors, so I believe there is something wrong with the VGA.
 
+I was able to get an output on my screen and all it was the two squares that represent the two individual players. The two squares did not do anything when the program. They did not move or shoot. I believe that the reason for this was a memory issue in my code that caused it to not process an input and move the squares. I think that if I had taken a little more time on the code itself I could have found the exact problem but you gotta live with the consequences.
+
+All in all I loved working on the project itself. It gave me a great deal of a challenge trying to mess around with the code to get the output I was wishing for. I would like to say thank you for the semester, I have learned a lot about the subject and hope that I expand on it in the future with my Robotics Engineering major.
+
 Here is the link to my GitHub containing the code I used.
 https://github.com/thebeard7/Spacewar
 
